@@ -1,41 +1,41 @@
 {
-  "date": "2026-11-16",
-  "sha": "c9540f3",
+  "date": "2026-11-23",
+  "sha": "80a88ab",
   "sizes": [
     {
       "n": 50,
       "probes": 50,
       "recall5": 1,
       "recall10": 1,
-      "fullLoadTokens": 588,
+      "fullLoadTokens": 592,
       "retrievedTokens10": 117,
-      "savingsPct": 80.1
+      "savingsPct": 80.24
     },
     {
       "n": 200,
       "probes": 200,
       "recall5": 1,
       "recall10": 1,
-      "fullLoadTokens": 2362,
-      "retrievedTokens10": 118,
-      "savingsPct": 95
+      "fullLoadTokens": 2456,
+      "retrievedTokens10": 122,
+      "savingsPct": 95.03
     },
     {
       "n": 1000,
       "probes": 200,
       "recall5": 1,
       "recall10": 1,
-      "fullLoadTokens": 12055,
-      "retrievedTokens10": 119,
-      "savingsPct": 99.01
+      "fullLoadTokens": 12232,
+      "retrievedTokens10": 122,
+      "savingsPct": 99
     },
     {
       "n": 5000,
       "probes": 200,
       "recall5": 1,
       "recall10": 1,
-      "fullLoadTokens": 60258,
-      "retrievedTokens10": 119,
+      "fullLoadTokens": 60747,
+      "retrievedTokens10": 120,
       "savingsPct": 99.8
     }
   ]
